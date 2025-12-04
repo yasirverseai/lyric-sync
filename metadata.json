@@ -1,0 +1,5 @@
+{
+  "name": "LyricSync",
+  "description": "A browser-based tool to visualize and preview song lyrics synchronized with an audio file using LRC timestamps.",
+  "requestFramePermissions": []
+}
